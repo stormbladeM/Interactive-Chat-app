@@ -1,0 +1,143 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+/* .rubik-<uniquifier{
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+/* 
+## Colors
+
+### Primary
+
+- Purple 600: hsl(238, 40%, 52%)
+- Pink 400: hsl(358, 79%, 66%)
+- Purple 200: hsl(239, 57%, 85%)
+- Pink 200: hsl(357, 100%, 86%)
+
+### Neutral
+
+- Grey 800: hsl(212, 24%, 26%)
+- Grey 500: hsl(211, 10%, 45%)
+- Grey 100: hsl(223, 19%, 93%)
+- Grey 50: hsl(228, 33%, 97%)
+- White: hsl(0, 100%, 100%)
+
+## Typography
+
+### Body Copy
+
+- Font size (paragraph): 16px
+
+### Font
+
+- Family: [Rubik](https://fonts.google.com/specimen/Rubik)
+- Weights: 400, 500, 700/*  */
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  max-width: 1440px;
+  height: 100vh;
+  margin: auto;
+  background-color: hsl(223, 19%, 93%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  width: max-content;
+  background-color: hsl(223, 19%, 93%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.new {
+  display: flex;
+
+  max-width: 600px;
+  width: 100%;
+  background-color: hsl(0, 100%, 100%);
+  margin-bottom: 20px;
+  padding: 10px;
+  gap: 20px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  align-items: center;
+}
+.btn {
+}
+.mini {
+  padding: 2px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.info {
+  display: flex;
+  gap: 10px;
+  position: relative;
+  margin-bottom: 5px;
+  width: 100%;
+  padding: 2px;
+  align-items: center;
+  align-content: center;
+}
+.reply {
+  position: absolute;
+  right: 3px;
+}
+.image {
+  width: 30px;
+}
+.text-block {
+  display: flex;
+  background-color: white;
+  width: 600px;
+  justify-content: space-between;
+  padding: 5px;
+  align-items: self-start;
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin-top: -15px;
+  margin-bottom: 10px;
+}
+.text-area {
+  height: 70px;
+  width: 80%;
+  padding: 5px;
+}
+.delete-edit {
+  color: hsl(358, 79%, 66%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 5px;
+  border-radius: 5px;
+
+  font-weight: 700;
+  box-sizing: border-box;
+  gap: 20px;
+}
+.replies {
+  max-width: 540px;
+  width: 100%;
+  box-sizing: border-box;
+  float: right;
+}
+.replies .replies {
+  max-width: 100%; /* Prevent excessive narrowing for nested replies */
+}
+@media (max-width: 600px) {
+  .new {
+    max-width: 100%;
+    padding: 8px;
+  }
+  .replies {
+    max-width: 95%; /* Slightly less reduction on mobile */
+    margin-left: 10px;
+  }
+}
